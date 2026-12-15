@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>吹田市の国民健康保険料 計算ツール【令和8年度】大阪府内の順位も</title>
+<meta name="description" content="吹田市の令和8年度の国民健康保険料を、年収と家族構成から計算。大阪府内43市区町村の中で何番目に安いかも同時にわかります。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- Google Search Console 確認タグ・AdSenseタグはここに入れる -->
+</head><body>
+<header class="site"><div class="wrap"><a class="logo" href="./">国保料くらべ</a><span class="crumb"><a href="osaka.html">大阪府</a> › 吹田市</span></div></header>
+<main class="wrap">
+<div id="app" data-pref="osaka" data-city="suita" data-base="">
+<h1>吹田市の国民健康保険料を計算</h1>
+<p class="lead">令和8年度の料率で計算します。年収と家族構成を入れると、年間の保険料と、大阪府内で何番目に安いかが出ます。</p>
+<div class="form"><div class="members"></div>
+<div class="row-btn"><button type="button" class="btn" data-add>家族を追加する</button></div>
+<p class="note" style="margin:10px 0 0">国保に入る人だけを入力してください。会社員の家族など、国保に入らない人は入れません。金額は前年(令和7年)1〜12月の収入です。</p></div>
+<div class="slip-area"></div>
+
+<h2>大阪府内の市区町村と比べる</h2>
+<p class="note">上の条件で、大阪府内43市区町村の年間保険料を安い順に並べています。</p>
+<ol class="rank"></ol>
+
+</div>
+<h2>吹田市の令和8年度の料率</h2>
+<div style="overflow-x:auto"><table class="rates num"><thead><tr><th>区分</th><th>所得割</th><th>均等割</th><th>平等割</th><th>限度額</th></tr></thead><tbody>
+<tr><td>医療分</td><td>9.50%</td><td>34,990円</td><td>33,908円</td><td>66万円</td></tr><tr><td>後期高齢者支援金分</td><td>3.06%</td><td>11,191円</td><td>10,845円</td><td>26万円</td></tr><tr><td>介護分</td><td>2.60%</td><td>18,682円</td><td>—</td><td>17万円</td></tr><tr><td>子ども・子育て支援金分</td><td>0.28%</td><td>1,742円</td><td>—</td><td>3万円</td></tr><tr><td colspan='5' class='note' style='text-align:left'>子ども分は18歳以上の人に1人あたり99円が加算されます(18歳未満は均等割なし)</td></tr>
+</tbody></table></div>
+<h2>よくある質問</h2>
+<dl class="faq">
+<dt>吹田市の国民健康保険料はどうやって決まりますか?</dt>
+<dd>前年の所得から基礎控除43万円を引いた額に料率をかける「所得割」と、加入者1人ごとにかかる「均等割」、1世帯ごとにかかる「平等割」を合計して決まります。区分ごとに年間の上限(限度額)があります。</dd>
+<dt>令和8年度から何が変わりましたか?</dt>
+<dd>新しく「子ども・子育て支援金分」が加わりました。18歳以上の加入者がいる世帯は、これまでより少し保険料が上がります。</dd>
+<dt>会社を辞めたら国保と任意継続のどちらが安いですか?</dt>
+<dd>前年の収入が高いと、国保の方が高くなることがよくあります。退職後の国保料はこのツールで出せるので、勤務先の健康保険の任意継続の保険料と比べてみてください。</dd>
+</dl>
+</main>
+<footer><div class="wrap">
+<p>計算結果は目安です。低所得世帯の軽減(7割・5割・2割)、資産割(固定資産税に応じた部分)、年度途中の加入・脱退は反映していません。正確な金額はお住まいの市区町村にお問い合わせください。</p>
+<p>料率の出典: <a href="https://www.pref.osaka.lg.jp/o100080/kokuho/iryouseido/hokenryouritsu/hokenryouritsu2.html">大阪府「令和8年度大阪府市町村標準保険料率等の算定結果について」</a>、堺市ホームページ</p>
+<p>© 国保料くらべ</p></div></footer>
+<script src="data.js"></script><script src="calc.js"></script><script src="ui.js"></script>
+</body></html>
