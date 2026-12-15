@@ -1,0 +1,79 @@
+:root{
+  --paper:#F3F6F2; --sheet:#FFFFFF; --ink:#1D2B3A; --sub:#5E6B65;
+  --rule:#4E7A63; --rule-soft:#C9D8CE; --stamp:#B8322A; --bar:#9DBFAA; --focus:#2F6FD1;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#121815; --sheet:#1B231F; --ink:#E4EBE7; --sub:#9AA8A1;
+    --rule:#7FB396; --rule-soft:#2E3D35; --stamp:#E0675E; --bar:#3F6A52; --focus:#7FA8F0; color-scheme: dark; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;line-height:1.75;font-size:16px}
+a{color:var(--rule)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+header.site{border-bottom:2px solid var(--rule);background:var(--sheet)}
+header.site .wrap{display:flex;align-items:baseline;justify-content:space-between;padding-top:12px;padding-bottom:10px;gap:12px}
+.logo{font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+.crumb{font-size:13px;color:var(--sub)}
+.crumb a{color:var(--sub)}
+h1{font-size:26px;line-height:1.4;margin:28px 0 6px;letter-spacing:.02em}
+h2{font-size:19px;margin:36px 0 10px;padding-left:10px;border-left:4px solid var(--rule)}
+.lead{color:var(--sub);margin:0 0 20px}
+.num{font-variant-numeric:tabular-nums}
+/* 入力 */
+.form{background:var(--sheet);border:1px solid var(--rule-soft);padding:16px;border-radius:4px}
+.member{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 0;border-bottom:1px dashed var(--rule-soft)}
+.member:first-child{padding-top:0}
+.member .who{grid-column:1/-1;display:flex;justify-content:space-between;font-weight:700;font-size:14px}
+.member .who button{font:inherit;font-weight:400;font-size:13px;background:none;border:0;color:var(--sub);text-decoration:underline;cursor:pointer;padding:0}
+label{display:block;font-size:13px;color:var(--sub)}
+select,input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--rule-soft);border-radius:3px;padding:8px}
+.amount{grid-column:1/-1;display:flex;align-items:center;gap:6px}
+.amount input{text-align:right;flex:1;min-width:0}
+.amount span{white-space:nowrap}
+.row-btn{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btn{font:inherit;font-size:15px;padding:10px 14px;border-radius:3px;border:1px solid var(--rule);background:var(--sheet);color:var(--rule);cursor:pointer}
+.btn.primary{background:var(--rule);color:var(--sheet);font-weight:700}
+/* 納付書風の結果 */
+.slip{margin-top:20px;background:var(--sheet);border:2px solid var(--rule);position:relative}
+.slip .head{display:flex;justify-content:space-between;align-items:center;background:var(--rule);color:var(--sheet);padding:6px 12px;font-size:14px;font-weight:700}
+.slip .body{padding:16px 14px 14px}
+.slip .total{display:flex;align-items:baseline;gap:6px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.slip .total .yen{font-size:40px;font-weight:700;letter-spacing:.02em}
+.slip .total .unit{font-size:15px}
+.slip .monthly{color:var(--sub);font-size:14px;margin-top:6px}
+.slip table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+.slip td{padding:5px 0;border-bottom:1px dotted var(--rule-soft)}
+.slip td:last-child{text-align:right}
+.stamp{position:absolute;right:14px;top:44px;width:76px;height:76px;border:2px solid var(--stamp);border-radius:50%;color:var(--stamp);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);font-size:12px;line-height:1.3;text-align:center;font-weight:700}
+.stamp b{font-size:20px}
+/* ランキング */
+.rank{list-style:none;padding:0;margin:0;background:var(--sheet);border:1px solid var(--rule-soft)}
+.rank li{display:grid;grid-template-columns:2.2em 6.2em 1fr 6.4em;align-items:center;gap:8px;padding:7px 10px;border-bottom:1px solid var(--rule-soft);font-size:14px}
+.rank li:last-child{border-bottom:0}
+.rank li.me{background:color-mix(in srgb,var(--stamp) 10%,var(--sheet));font-weight:700}
+.rank .pos{color:var(--sub);text-align:right}
+.rank .bar{height:10px;background:var(--bar);border-radius:1px}
+.rank .yen{text-align:right}
+.rank a{color:var(--ink);text-decoration:none}
+.rank a:hover{text-decoration:underline}
+.gap{margin:12px 0;font-size:15px}
+/* 料率表 */
+.rates{width:100%;border-collapse:collapse;font-size:13px;background:var(--sheet)}
+.rates th,.rates td{border:1px solid var(--rule-soft);padding:6px;text-align:right}
+.rates th:first-child,.rates td:first-child{text-align:left}
+.rates thead th{background:color-mix(in srgb,var(--rule) 12%,var(--sheet))}
+.note{font-size:13px;color:var(--sub)}
+.cities{columns:3;column-gap:16px;padding:0;list-style:none;font-size:15px}
+.cities li{break-inside:avoid;padding:3px 0}
+.pref-grid{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.pref-grid li a,.pref-grid li span{display:inline-block;padding:6px 12px;border:1px solid var(--rule);border-radius:3px;text-decoration:none}
+.pref-grid li span{border-color:var(--rule-soft);color:var(--sub)}
+.faq dt{font-weight:700;margin-top:14px}
+.faq dd{margin:4px 0 0}
+footer{margin-top:48px;padding:20px 0 40px;border-top:1px solid var(--rule-soft);font-size:12px;color:var(--sub)}
+@media (max-width:480px){ h1{font-size:22px} .cities{columns:2} .rank li{grid-template-columns:2em 5.6em 1fr 5.8em;font-size:13px} .slip .total .yen{font-size:34px} }
